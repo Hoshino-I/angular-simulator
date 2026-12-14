@@ -38,7 +38,7 @@ const users: IUser[] = [
   {name: 'Руслан', age: 17}
 ];
 
-const filtered = users.filter((user) => {
+const filtered: IUser[] = users.filter((user) => {
   if (user.age! > 18) {
     return true;
   }
